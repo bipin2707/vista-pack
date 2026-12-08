@@ -1,0 +1,51 @@
+<section class="page-hero">
+  <div class="container page-hero__content">
+    <span class="page-hero__eyebrow">Gallery</span>
+    <h1 class="page-hero__title">Our Products & Facility</h1>
+    <p class="page-hero__subtitle">A look at VISTA PACK's packaging products and manufacturing operations.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <app-section-heading
+      eyebrow="Gallery"
+      title="Packaging Products in Action"
+      subtitle="Browse images of our product range. Contact us to discuss your specific packaging requirements."
+      [centered]="true"
+    ></app-section-heading>
+
+    <!-- Filter Bar -->
+    <div class="gallery-filters">
+      <button
+        class="gallery-filter-btn"
+        [class.gallery-filter-btn--active]="activeFilter === filter"
+        *ngFor="let filter of filters"
+        (click)="setFilter(filter)">
+        {{ filter }}
+      </button>
+    </div>
+
+    <!-- Grid -->
+    <div class="gallery-grid">
+      <div class="gallery-item" *ngFor="let item of filteredItems">
+        <div class="gallery-item__image-wrap">
+          <img [src]="item.src" [alt]="item.alt" class="gallery-item__image" loading="lazy" />
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__caption">{{ item.caption }}</span>
+            <span class="gallery-item__category">{{ item.category }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-note">
+      <p>
+        These images are representative of our product categories. For images of specific products or batches, please
+        <a routerLink="/contact">contact us directly</a>.
+      </p>
+    </div>
+  </div>
+</section>
+
+<app-cta></app-cta>

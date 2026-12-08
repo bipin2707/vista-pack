@@ -1,0 +1,130 @@
+[
+  {
+    "id": "ld-covers-pouches",
+    "name": "LD Covers & Pouches",
+    "slug": "ld-covers-pouches",
+    "shortDescription": "High-quality Low Density Polyethylene covers and pouches for industrial packaging applications.",
+    "description": "VISTA PACK manufactures a comprehensive range of LD (Low Density Polyethylene) covers and pouches tailored for industrial and commercial packaging requirements. These flexible packaging solutions offer excellent moisture resistance, durability, and are available in a variety of sizes and configurations to meet your specific needs.",
+    "features": [
+      "Excellent moisture and dust protection",
+      "High tensile strength for reliable packaging",
+      "Available in transparent and printed variants",
+      "Customisable in size, thickness and colour",
+      "Suitable for single-use and heavy-duty applications",
+      "Lightweight yet durable construction"
+    ],
+    "specifications": [
+      { "label": "Material", "value": "Low Density Polyethylene (LDPE)" },
+      { "label": "Thickness", "value": "Available in multiple micron options (contact us for details)" },
+      { "label": "Colour", "value": "Transparent, White, Custom printed" },
+      { "label": "Customisation", "value": "Size, thickness, colour and print available" }
+    ],
+    "applications": [
+      "Industrial component packaging",
+      "Electronics and hardware protection",
+      "Textile and garment packaging",
+      "Agricultural and produce packaging",
+      "Retail and consumer goods",
+      "Export packaging"
+    ],
+    "customization": "All LD covers and pouches can be manufactured to your exact size, thickness and printing requirements. Contact us with your specifications for a tailored quote.",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
+    "category": "Flexible Packaging"
+  },
+  {
+    "id": "plain-ld-covers",
+    "name": "Plain LD Covers",
+    "slug": "plain-ld-covers",
+    "shortDescription": "Versatile plain Low Density Polyethylene covers for straightforward protective packaging needs.",
+    "description": "Plain LD Covers from VISTA PACK are reliable, cost-effective protective solutions manufactured from quality Low Density Polyethylene. These covers are ideal for protecting products during storage, transit and handling, offering a clean, unprinted finish suitable for a wide range of industrial applications.",
+    "features": [
+      "Clean, unprinted transparent finish",
+      "Cost-effective protective packaging",
+      "Moisture-proof and dust-resistant",
+      "Flexible and easy to apply",
+      "Available in a range of sizes",
+      "Suitable for storage and transit use"
+    ],
+    "specifications": [
+      { "label": "Material", "value": "Low Density Polyethylene (LDPE)" },
+      { "label": "Finish", "value": "Plain / Unprinted" },
+      { "label": "Colour", "value": "Transparent / Natural" },
+      { "label": "Customisation", "value": "Size and thickness available on request" }
+    ],
+    "applications": [
+      "Machine and equipment covers",
+      "Furniture and appliance protection",
+      "Industrial goods storage",
+      "Component and parts protection",
+      "Pallet wrapping",
+      "General warehouse use"
+    ],
+    "customization": "Plain LD covers are available in custom sizes and thicknesses. Provide your dimensions and quantity requirements for a prompt quotation.",
+    "image": "https://images.unsplash.com/photo-1620219365994-aa01ce5f9e0c?w=800&q=80",
+    "category": "Flexible Packaging"
+  },
+  {
+    "id": "barcode-labels",
+    "name": "Barcode Labels",
+    "slug": "barcode-labels",
+    "shortDescription": "Precision-printed barcode labels for efficient inventory management and product identification.",
+    "description": "VISTA PACK supplies professionally printed barcode labels designed for accurate scanning and long-term durability. Our barcode labels are suitable for a variety of surfaces and environments, supporting your inventory management, shipping, warehousing and retail operations with reliable identification solutions.",
+    "features": [
+      "High-contrast print for reliable scanning",
+      "Available in 1D and 2D barcode formats",
+      "Strong adhesive backing",
+      "Resistant to moisture, abrasion and smearing",
+      "Compatible with all standard barcode scanners",
+      "Available in rolls or sheets"
+    ],
+    "specifications": [
+      { "label": "Barcode Types", "value": "Code 128, Code 39, EAN-13, QR Code and others on request" },
+      { "label": "Format", "value": "Rolls or sheets" },
+      { "label": "Adhesive", "value": "Permanent or removable (on request)" },
+      { "label": "Customisation", "value": "Size, format, content and design available" }
+    ],
+    "applications": [
+      "Inventory and warehouse management",
+      "Shipping and logistics labels",
+      "Retail product identification",
+      "Manufacturing and production tracking",
+      "Asset tagging",
+      "Dispatch and order management"
+    ],
+    "customization": "Barcode labels can be customised with your brand, logo, sequential numbering, QR codes or any required data format. Contact us with your label design and volume requirements.",
+    "image": "https://images.unsplash.com/photo-1616606103915-dea7be788566?w=800&q=80",
+    "category": "Labels"
+  },
+  {
+    "id": "corrugated-boxes",
+    "name": "Corrugated Boxes",
+    "slug": "corrugated-boxes",
+    "shortDescription": "Strong, reliable corrugated boxes engineered to protect your products through storage and transit.",
+    "description": "VISTA PACK manufactures corrugated boxes built for the demands of industrial and commercial packaging. Our boxes provide excellent stacking strength, impact resistance and product protection, making them the trusted choice for manufacturers, exporters and distributors who require dependable secondary packaging.",
+    "features": [
+      "High stacking and compression strength",
+      "Excellent protection during transit and storage",
+      "Lightweight yet structurally robust",
+      "Available in single, double and triple wall options",
+      "Customisable dimensions and printing",
+      "Eco-friendly and recyclable materials"
+    ],
+    "specifications": [
+      { "label": "Wall Type", "value": "Single wall, Double wall, Triple wall (as required)" },
+      { "label": "Flute Type", "value": "Available in standard flute profiles" },
+      { "label": "Print", "value": "Plain or custom printed (1 to 3 colour)" },
+      { "label": "Customisation", "value": "Length, width, height and print available to specification" }
+    ],
+    "applications": [
+      "Industrial goods and components",
+      "Electronics and appliances",
+      "Food and beverage packaging",
+      "Pharmaceutical packaging",
+      "Export and shipping cartons",
+      "E-commerce and retail fulfilment"
+    ],
+    "customization": "All corrugated boxes are manufactured to your exact dimensional and strength requirements. We supply boxes to match your product dimensions, weight and stacking needs. Contact us with your specifications.",
+    "image": "https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?w=800&q=80",
+    "category": "Corrugated Packaging"
+  }
+]

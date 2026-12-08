@@ -1,0 +1,80 @@
+<section class="page-hero">
+  <div class="container page-hero__content">
+    <span class="page-hero__eyebrow">Industries We Serve</span>
+    <h1 class="page-hero__title">Packaging Across Sectors</h1>
+    <p class="page-hero__subtitle">VISTA PACK supplies packaging products to manufacturers, exporters and distributors across a wide range of industrial sectors.</p>
+  </div>
+</section>
+
+<ng-container *ngIf="company">
+  <section class="section">
+    <div class="container">
+      <app-section-heading
+        eyebrow="Sectors We Serve"
+        title="Industries We Serve"
+        subtitle="From manufacturing and pharmaceuticals to retail and logistics — our packaging solutions support businesses across diverse industries."
+        [centered]="true"
+      ></app-section-heading>
+      <div class="industries-grid">
+        <div class="industry-card" *ngFor="let industry of company.industries">
+          <div class="industry-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+            </svg>
+          </div>
+          <h3 class="industry-card__name">{{ industry.name }}</h3>
+          <p class="industry-card__desc">{{ industry.description }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--grey products-link-section">
+    <div class="container">
+      <app-section-heading
+        eyebrow="Our Solutions"
+        title="Packaging Products for Every Industry"
+        subtitle="Explore our product range to find the right packaging solution for your sector."
+        [centered]="true"
+      ></app-section-heading>
+      <div class="product-links-grid">
+        <a routerLink="/products/ld-covers-pouches" class="product-link-card">
+          <span class="product-link-card__name">LD Covers & Pouches</span>
+          <span class="product-link-card__cat">Flexible Packaging</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14M12 5l7 7-7 7"></path>
+          </svg>
+        </a>
+        <a routerLink="/products/plain-ld-covers" class="product-link-card">
+          <span class="product-link-card__name">Plain LD Covers</span>
+          <span class="product-link-card__cat">Flexible Packaging</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14M12 5l7 7-7 7"></path>
+          </svg>
+        </a>
+        <a routerLink="/products/barcode-labels" class="product-link-card">
+          <span class="product-link-card__name">Barcode Labels</span>
+          <span class="product-link-card__cat">Labels</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14M12 5l7 7-7 7"></path>
+          </svg>
+        </a>
+        <a routerLink="/products/corrugated-boxes" class="product-link-card">
+          <span class="product-link-card__name">Corrugated Boxes</span>
+          <span class="product-link-card__cat">Corrugated Packaging</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14M12 5l7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+</ng-container>
+
+<app-cta></app-cta>

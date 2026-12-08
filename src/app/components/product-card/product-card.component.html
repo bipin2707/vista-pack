@@ -1,0 +1,17 @@
+<article class="product-card">
+  <div class="product-card__image-wrap">
+    <img [src]="image" [alt]="name + ' — VISTA PACK'" class="product-card__image" loading="lazy" />
+    <span class="product-card__category">{{ category }}</span>
+  </div>
+  <div class="product-card__body">
+    <h3 class="product-card__name">{{ name }}</h3>
+    <p class="product-card__desc">{{ description }}</p>
+    <a [routerLink]="'/products/' + slug" class="product-card__link">
+      View Details
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+           stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 12h14M12 5l7 7-7 7"></path>
+      </svg>
+    </a>
+  </div>
+</article>

@@ -1,0 +1,93 @@
+<section class="page-hero">
+  <div class="container page-hero__content">
+    <span class="page-hero__eyebrow">Our Quality Commitment</span>
+    <h1 class="page-hero__title">Quality You Can Rely On</h1>
+    <p class="page-hero__subtitle">At VISTA PACK, quality is not a certification — it is a practice embedded in how we manufacture and deliver every order.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <app-section-heading
+      eyebrow="Quality at VISTA PACK"
+      title="How We Maintain Quality"
+      subtitle="Our approach to quality is straightforward: consistent materials, accurate manufacturing and thorough inspection before every dispatch."
+      [centered]="true"
+    ></app-section-heading>
+
+    <div class="quality-grid">
+      <div class="quality-card" *ngFor="let point of qualityPoints">
+        <div class="quality-card__icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+        </div>
+        <h3 class="quality-card__title">{{ point.title }}</h3>
+        <p class="quality-card__desc">{{ point.description }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--navy quality-promise">
+  <div class="container quality-promise__inner">
+    <div class="quality-promise__content">
+      <app-section-heading
+        eyebrow="Our Promise"
+        title="What to Expect from Every Order"
+        subtitle="When you order from VISTA PACK, you can count on products that match your specifications, delivered when committed."
+        [light]="true"
+      ></app-section-heading>
+      <ul class="promise-list">
+        <li class="promise-list__item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          Products manufactured to your exact dimensions and specifications
+        </li>
+        <li class="promise-list__item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          Consistent quality across repeat orders
+        </li>
+        <li class="promise-list__item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          Inspection completed before dispatch
+        </li>
+        <li class="promise-list__item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          Direct communication — no call centres or intermediaries
+        </li>
+        <li class="promise-list__item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          Responsive handling of any concerns or issues
+        </li>
+      </ul>
+    </div>
+    <div class="quality-promise__image">
+      <img
+        src="https://images.unsplash.com/photo-1605810230434-7631ac76ec81?w=800&q=80"
+        alt="Quality packaging manufacturing process"
+        loading="lazy"
+      />
+    </div>
+  </div>
+</section>
+
+<app-cta
+  title="Discuss your quality requirements with us"
+  subtitle="Contact VISTA PACK to tell us your specifications and we will make sure your packaging meets them."
+></app-cta>

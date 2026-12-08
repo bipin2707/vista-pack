@@ -1,0 +1,161 @@
+<!-- Page Hero -->
+<section class="page-hero">
+  <div class="page-hero__overlay"></div>
+  <div class="container page-hero__content">
+    <span class="page-hero__eyebrow">About VISTA PACK</span>
+    <h1 class="page-hero__title">Packaging Excellence.<br />Built on Trust.</h1>
+    <p class="page-hero__subtitle">A B2B packaging manufacturer based in Bommasandra Industrial Area, Bengaluru.</p>
+  </div>
+</section>
+
+<ng-container *ngIf="company">
+
+  <!-- Company Introduction -->
+  <section class="section">
+    <div class="container about-intro">
+      <div class="about-intro__content">
+        <app-section-heading
+          eyebrow="Our Company"
+          title="Who We Are"
+          subtitle="VISTA PACK is a packaging solutions company and corrugated boxes manufacturer located in the heart of Bengaluru's industrial sector."
+        ></app-section-heading>
+        <p class="about-para">
+          Based in Bommasandra Industrial Area, Bengaluru, VISTA PACK manufactures and supplies a focused range of packaging products including LD covers, plain LD covers, barcode labels and corrugated boxes. We serve B2B customers — manufacturers, distributors, exporters and businesses across Karnataka — who need reliable, consistent packaging to protect their goods and support their operations.
+        </p>
+        <p class="about-para">
+          Our products are available with customisation in sizes, specifications and printing to match our customers' specific requirements. We work directly with our clients, providing responsive service and straightforward communication from enquiry through to delivery.
+        </p>
+      </div>
+      <div class="about-intro__image">
+        <img
+          src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?w=800&q=80"
+          alt="VISTA PACK packaging manufacturing operations"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- Owner Section -->
+  <section class="section section--grey owner-section">
+    <div class="container">
+      <div class="owner-card">
+        <div class="owner-card__image-wrap">
+          <div class="owner-card__image-placeholder">
+            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </div>
+        </div>
+        <div class="owner-card__content">
+          <span class="owner-card__eyebrow">Proprietor</span>
+          <h2 class="owner-card__name">{{ company.owner.name }}</h2>
+          <p class="owner-card__title">{{ company.owner.title }}, VISTA PACK</p>
+          <blockquote class="owner-card__message">
+            "{{ company.owner.message }}"
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vision & Mission -->
+  <section class="section vm-section">
+    <div class="container">
+      <app-section-heading
+        eyebrow="Our Direction"
+        title="Vision & Mission"
+        [centered]="true"
+      ></app-section-heading>
+      <div class="vm-grid">
+        <div class="vm-card">
+          <div class="vm-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="2"></circle>
+              <path d="M12 2a7 7 0 0 1 7 7c0 5.25-7 13-7 13S5 14.25 5 9a7 7 0 0 1 7-7z"></path>
+            </svg>
+          </div>
+          <h3 class="vm-card__title">Our Vision</h3>
+          <p class="vm-card__text">{{ company.vision }}</p>
+        </div>
+        <div class="vm-card">
+          <div class="vm-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m22 2-7 20-4-9-9-4Z"></path>
+              <path d="M22 2 11 13"></path>
+            </svg>
+          </div>
+          <h3 class="vm-card__title">Our Mission</h3>
+          <p class="vm-card__text">{{ company.mission }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="section section--grey values-section">
+    <div class="container">
+      <app-section-heading
+        eyebrow="What We Stand For"
+        title="Our Values"
+        [centered]="true"
+      ></app-section-heading>
+      <div class="values-grid">
+        <div class="value-card" *ngFor="let val of company.values">
+          <div class="value-card__accent"></div>
+          <h3 class="value-card__title">{{ val.title }}</h3>
+          <p class="value-card__desc">{{ val.description }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Business Details -->
+  <section class="section biz-section">
+    <div class="container">
+      <app-section-heading
+        eyebrow="Business Information"
+        title="Registered Business Details"
+      ></app-section-heading>
+      <div class="biz-details">
+        <div class="biz-detail-row">
+          <span class="biz-detail-label">Business Name</span>
+          <span class="biz-detail-value">{{ company.name }}</span>
+        </div>
+        <div class="biz-detail-row">
+          <span class="biz-detail-label">Proprietor</span>
+          <span class="biz-detail-value">{{ company.owner.name }}</span>
+        </div>
+        <div class="biz-detail-row">
+          <span class="biz-detail-label">GSTIN</span>
+          <span class="biz-detail-value biz-detail-value--mono">{{ company.contact.gstin }}</span>
+        </div>
+        <div class="biz-detail-row">
+          <span class="biz-detail-label">Address</span>
+          <span class="biz-detail-value">{{ company.contact.fullAddress }}</span>
+        </div>
+        <div class="biz-detail-row">
+          <span class="biz-detail-label">Phone</span>
+          <span class="biz-detail-value">
+            <a href="tel:+918197127915" class="biz-link">{{ company.contact.phone }}</a>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</ng-container>
+
+<!-- CTA -->
+<app-cta
+  title="Partner with VISTA PACK for your packaging needs"
+  subtitle="Contact us to discuss your requirements and get a customised quotation."
+  primaryLabel="Contact Us"
+  primaryRoute="/contact"
+  secondaryLabel="Our Products"
+  secondaryRoute="/products"
+></app-cta>

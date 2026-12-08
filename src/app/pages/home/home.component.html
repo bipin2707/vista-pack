@@ -1,0 +1,175 @@
+<!-- Hero Section -->
+<section class="hero" aria-label="Hero">
+  <div class="hero__bg">
+    <img
+      src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1600&q=80"
+      alt="Industrial packaging facility — corrugated boxes and packaging materials"
+      class="hero__bg-img"
+    />
+    <div class="hero__overlay"></div>
+  </div>
+  <div class="container hero__content">
+    <div class="hero__text animate-fade-up">
+      <span class="hero__eyebrow">Bommasandra Industrial Area, Bengaluru</span>
+      <h1 class="hero__heading">Packaging Solutions That Protect What Matters.</h1>
+      <p class="hero__desc">
+        From corrugated boxes to flexible packaging and barcode labels, VISTA PACK provides packaging solutions to support your business needs.
+      </p>
+      <div class="hero__cta">
+        <a routerLink="/products" class="btn btn--primary btn--lg">Explore Products</a>
+        <a routerLink="/contact" class="btn btn--outline btn--lg">Request a Quote</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero__scroll-indicator" aria-hidden="true">
+    <div class="hero__scroll-line"></div>
+  </div>
+</section>
+
+<!-- Company Introduction -->
+<section class="section intro" *ngIf="company">
+  <div class="container intro__inner">
+    <div class="intro__content animate-fade-up">
+      <app-section-heading
+        eyebrow="Who We Are"
+        title="VISTA PACK — Your Packaging Partner"
+        subtitle="A Bengaluru-based packaging manufacturer delivering corrugated boxes, LD covers, pouches and barcode labels to industrial and commercial businesses across Karnataka."
+      ></app-section-heading>
+      <div class="intro__stats">
+        <div class="intro__stat">
+          <span class="intro__stat-num">4+</span>
+          <span class="intro__stat-label">Product Lines</span>
+        </div>
+        <div class="intro__stat">
+          <span class="intro__stat-num">B2B</span>
+          <span class="intro__stat-label">Focus</span>
+        </div>
+        <div class="intro__stat">
+          <span class="intro__stat-num">KA</span>
+          <span class="intro__stat-label">Karnataka Based</span>
+        </div>
+      </div>
+      <a routerLink="/about" class="btn btn--outline-navy">Learn About Us</a>
+    </div>
+    <div class="intro__image animate-fade-up animate-delay-2">
+      <img
+        src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?w=800&q=80"
+        alt="VISTA PACK packaging manufacturing facility"
+        loading="lazy"
+      />
+    </div>
+  </div>
+</section>
+
+<!-- Products Section -->
+<section class="section section--grey products-section">
+  <div class="container">
+    <app-section-heading
+      eyebrow="Our Products"
+      title="Packaging Solutions for Every Need"
+      subtitle="From flexible LD packaging to corrugated boxes and identification labels — manufactured to your specifications."
+      [centered]="true"
+    ></app-section-heading>
+    <div class="products-grid">
+      <app-product-card
+        *ngFor="let product of products"
+        [name]="product.name"
+        [description]="product.shortDescription"
+        [image]="product.image"
+        [slug]="product.slug"
+        [category]="product.category"
+      ></app-product-card>
+    </div>
+    <div class="products-section__footer">
+      <a routerLink="/products" class="btn btn--navy">View All Products</a>
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="section why-section" *ngIf="company">
+  <div class="container">
+    <app-section-heading
+      eyebrow="Why VISTA PACK"
+      title="Built on Quality, Delivered with Reliability"
+      subtitle="We understand that your packaging is a critical part of your business. Here is what sets us apart."
+      [centered]="true"
+    ></app-section-heading>
+    <div class="why-grid">
+      <div class="why-card" *ngFor="let item of company.whyChooseUs; let i = index">
+        <div class="why-card__icon-wrap">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+        </div>
+        <h3 class="why-card__title">{{ item.title }}</h3>
+        <p class="why-card__desc">{{ item.description }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Industries -->
+<section class="section section--grey industries-section" *ngIf="company">
+  <div class="container">
+    <app-section-heading
+      eyebrow="Industries We Serve"
+      title="Packaging Across Sectors"
+      subtitle="VISTA PACK supplies to manufacturers, exporters and distributors across a wide range of industries."
+      [centered]="true"
+    ></app-section-heading>
+    <div class="industries-grid">
+      <div class="industry-pill" *ngFor="let industry of company.industries">
+        <div class="industry-pill__dot"></div>
+        <div>
+          <h4 class="industry-pill__name">{{ industry.name }}</h4>
+          <p class="industry-pill__desc">{{ industry.description }}</p>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-8">
+      <a routerLink="/industries" class="btn btn--outline-navy">See All Industries</a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<app-cta
+  title="Ready to discuss your packaging requirements?"
+  subtitle="Get in touch with the VISTA PACK team for a customised quotation tailored to your production needs."
+  primaryLabel="Request a Quote"
+  primaryRoute="/contact"
+  secondaryLabel="View Products"
+  secondaryRoute="/products"
+></app-cta>
+
+<!-- Contact Strip -->
+<section class="contact-strip" *ngIf="company">
+  <div class="container contact-strip__inner">
+    <div class="contact-strip__item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+           stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+        <circle cx="12" cy="10" r="3"></circle>
+      </svg>
+      <span>Bommasandra Industrial Area, Bengaluru – 560099</span>
+    </div>
+    <div class="contact-strip__divider"></div>
+    <div class="contact-strip__item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+           stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.42 2 2 0 0 1 3.6 1.26h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6.09 6.09l1.9-1.9a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 15z"></path>
+      </svg>
+      <a href="tel:+918197127915" class="contact-strip__link">+91 81971 27915</a>
+    </div>
+    <div class="contact-strip__divider"></div>
+    <div class="contact-strip__item">
+      <svg width="20" height="20" viewBox="0 0 32 32" fill="currentColor">
+        <path d="M16 0C7.163 0 0 7.163 0 16c0 2.828.737 5.484 2.028 7.797L0 32l8.413-2.008A15.933 15.933 0 0 0 16 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm7.344 19.419c-.402-.201-2.374-1.172-2.74-1.305-.367-.134-.634-.201-.9.2-.267.4-1.034 1.306-1.267 1.573-.234.267-.467.3-.868.1-.4-.2-1.69-.623-3.218-1.986-1.19-1.062-1.993-2.372-2.226-2.773-.234-.4-.025-.616.175-.815.18-.18.4-.467.6-.7.2-.234.267-.4.4-.667.134-.267.067-.5-.033-.7-.1-.2-.9-2.173-1.233-2.973-.325-.78-.656-.673-.9-.686l-.767-.013c-.267 0-.7.1-1.067.5s-1.4 1.367-1.4 3.334 1.433 3.867 1.633 4.133c.2.267 2.82 4.306 6.832 6.038.955.413 1.7.66 2.282.845.958.305 1.831.262 2.52.159.769-.114 2.374-.97 2.708-1.907.333-.937.333-1.74.233-1.907-.1-.167-.367-.267-.767-.467z"/>
+      </svg>
+      <a href="https://wa.me/918197127915" target="_blank" rel="noopener noreferrer" class="contact-strip__link contact-strip__link--wa">WhatsApp Us</a>
+    </div>
+  </div>
+</section>

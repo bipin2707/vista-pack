@@ -1,0 +1,38 @@
+<section class="page-hero">
+  <div class="container page-hero__content">
+    <span class="page-hero__eyebrow">Our Products</span>
+    <h1 class="page-hero__title">Packaging Products</h1>
+    <p class="page-hero__subtitle">Custom-manufactured packaging solutions for industrial and commercial businesses across Karnataka.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <app-section-heading
+      eyebrow="Product Range"
+      title="What We Manufacture"
+      subtitle="All products are available with customisation in sizes, specifications and printing to your exact requirements."
+      [centered]="true"
+    ></app-section-heading>
+
+    <div class="products-grid">
+      <app-product-card
+        *ngFor="let product of products"
+        [name]="product.name"
+        [description]="product.shortDescription"
+        [image]="product.image"
+        [slug]="product.slug"
+        [category]="product.category"
+      ></app-product-card>
+    </div>
+  </div>
+</section>
+
+<app-cta
+  title="Need a custom packaging solution?"
+  subtitle="Contact us to discuss your specifications and request a quotation."
+  primaryLabel="Request a Quote"
+  primaryRoute="/contact"
+  secondaryLabel="Contact Us"
+  secondaryRoute="/contact"
+></app-cta>
