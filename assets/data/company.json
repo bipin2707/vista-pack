@@ -1,0 +1,110 @@
+{
+  "name": "VISTA PACK",
+  "tagline": "Packaging Excellence. Built on Trust.",
+  "description": "VISTA PACK is a Bengaluru-based packaging solutions provider specialising in corrugated boxes, LD covers, pouches and barcode labels. We serve industrial and commercial customers across Karnataka with reliable, quality-focused packaging products.",
+  "owner": {
+    "name": "Tuku Biswas",
+    "title": "Proprietor",
+    "message": "At VISTA PACK, we believe that the right packaging is the foundation of a reliable supply chain. Our commitment is to provide our customers with packaging that protects their products, reflects their standards and supports their business operations."
+  },
+  "contact": {
+    "phone": "+91 81971 27915",
+    "whatsapp": "918197127915",
+    "address": {
+      "line1": "Building No. 124",
+      "line2": "Near Sri Pandurangaswamy Temple",
+      "line3": "Bommasandra Industrial Area",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pincode": "560099",
+      "country": "India"
+    },
+    "fullAddress": "Building No. 124, Near Sri Pandurangaswamy Temple, Bommasandra Industrial Area, Bengaluru, Karnataka – 560099, India.",
+    "gstin": "29GVKPM6990LIZE",
+    "mapUrl": "https://www.google.com/maps?q=Bommasandra+Industrial+Area+Bengaluru+Karnataka+560099"
+  },
+  "values": [
+    {
+      "title": "Quality",
+      "description": "Every product we manufacture meets consistent quality standards to ensure your goods are protected reliably."
+    },
+    {
+      "title": "Reliability",
+      "description": "We honour our commitments on delivery timelines and product specifications, so your operations are never disrupted."
+    },
+    {
+      "title": "Customer Focus",
+      "description": "We work closely with our customers to understand their specific packaging requirements and provide solutions that fit."
+    },
+    {
+      "title": "Integrity",
+      "description": "Honest pricing, transparent communication and straightforward business dealings are the foundation of how we work."
+    }
+  ],
+  "vision": "To be the most trusted packaging solutions partner for industrial and commercial businesses in Karnataka, known for consistent quality and dependable service.",
+  "mission": "To manufacture and supply reliable packaging products that protect our customers' goods, support their supply chains and add value to their operations — delivered on time, every time.",
+  "industries": [
+    {
+      "name": "Manufacturing",
+      "description": "Packaging for components, finished goods and industrial equipment across a wide range of manufacturing sectors.",
+      "icon": "factory"
+    },
+    {
+      "name": "Electronics & Electricals",
+      "description": "Protective packaging solutions for sensitive electronic components, devices and assemblies.",
+      "icon": "cpu"
+    },
+    {
+      "name": "Pharmaceuticals",
+      "description": "Reliable secondary packaging for pharmaceutical products requiring clean, secure protection.",
+      "icon": "flask-conical"
+    },
+    {
+      "name": "Food & Beverage",
+      "description": "Hygienic, food-safe packaging materials for processed food products and beverages.",
+      "icon": "package"
+    },
+    {
+      "name": "Retail & E-commerce",
+      "description": "Presentation and protective packaging for retail products and e-commerce fulfilment operations.",
+      "icon": "shopping-bag"
+    },
+    {
+      "name": "Logistics & Warehousing",
+      "description": "Durable transit packaging and labels that keep supply chains moving efficiently.",
+      "icon": "truck"
+    }
+  ],
+  "whyChooseUs": [
+    {
+      "title": "Local Manufacturer",
+      "description": "Based in Bommasandra Industrial Area, Bengaluru — close to your operations for faster delivery and responsive service.",
+      "icon": "map-pin"
+    },
+    {
+      "title": "Custom Solutions",
+      "description": "Every product is available in custom sizes, specifications and configurations to match your exact requirements.",
+      "icon": "settings"
+    },
+    {
+      "title": "Consistent Quality",
+      "description": "We maintain rigorous standards in our manufacturing process to deliver products that perform reliably, every time.",
+      "icon": "shield-check"
+    },
+    {
+      "title": "Competitive Pricing",
+      "description": "Direct manufacturer pricing with no intermediary markups, giving you better value for your packaging spend.",
+      "icon": "indian-rupee"
+    },
+    {
+      "title": "On-Time Delivery",
+      "description": "We understand that your production schedule depends on us. We deliver when we commit.",
+      "icon": "clock"
+    },
+    {
+      "title": "Dedicated Support",
+      "description": "Direct access to the team. No call centres — just straightforward communication with the people who make your packaging.",
+      "icon": "headphones"
+    }
+  ]
+}
